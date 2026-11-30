@@ -74,7 +74,7 @@
   "biggest_oi_expiry": "2027-01-15",
   "atm_iv": 0.8499,
   "straddle_move": 5.25,
-  "skew_5pct": 0.0615,
+  "skew_5pct": 0.0674,
   "gex_total_bn": -0.0,
   "gamma_flip": null,
   "gex_by_strike_bn": {
@@ -116,23 +116,23 @@
     },
     {
       "price": 51.02,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 51.16,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 51.3,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 51.44,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 51.58,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 51.72,
@@ -488,28 +488,28 @@
     "firm_total": 1173,
     "mm_total": 11225
   },
-  "dex_total_bn": 0.01,
+  "dex_total_bn": 0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-04",
       "dte": 7,
       "gex_bn": -0.001,
-      "oi": 16484,
-      "share": 0.3252
+      "oi": 16382,
+      "share": 0.2983
     },
     {
       "expiry": "2026-12-11",
       "dte": 14,
       "gex_bn": -0.0,
       "oi": 2181,
-      "share": 0.0152
+      "share": 0.0143
     },
     {
       "expiry": "2026-12-18",
       "dte": 21,
-      "gex_bn": 0.0,
+      "gex_bn": 0.001,
       "oi": 55386,
-      "share": 0.1484
+      "share": 0.162
     },
     {
       "expiry": "2027-01-08",
@@ -522,29 +522,29 @@
       "expiry": "2027-01-15",
       "dte": 49,
       "gex_bn": 0.001,
-      "oi": 155664,
-      "share": 0.4462
+      "oi": 149219,
+      "share": 0.461
     },
     {
       "expiry": "2027-02-19",
       "dte": 84,
       "gex_bn": -0.0,
       "oi": 10650,
-      "share": 0.0203
+      "share": 0.0198
     },
     {
       "expiry": "2027-03-19",
       "dte": 112,
       "gex_bn": 0.0,
       "oi": 16664,
-      "share": 0.0447
+      "share": 0.0446
     }
   ],
   "opex_biggest": {
     "expiry": "2027-01-15",
     "dte": 49,
-    "share": 0.4462,
-    "oi": 155664
+    "share": 0.461,
+    "oi": 149219
   },
   "iv_term": [
     {
