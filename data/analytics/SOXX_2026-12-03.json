@@ -1,0 +1,233 @@
+{
+  "ticker": "SOXX",
+  "date": "2026-12-03",
+  "spot": 147.3,
+  "put_wall": null,
+  "call_wall": null,
+  "top_put_oi": [],
+  "top_call_oi": [],
+  "pcr_oi": 1.297,
+  "pcr_vol": 1.199,
+  "max_pain": {
+    "2027-01-15": 500.0,
+    "2026-12-04": 497.5
+  },
+  "nearest_expiry": "2026-12-04",
+  "biggest_oi_expiry": "2027-01-15",
+  "atm_iv": 0.5,
+  "straddle_move": 49.8,
+  "skew_5pct": -17.215,
+  "gex_total_bn": 0.0,
+  "gamma_flip": null,
+  "gex_by_strike_bn": {},
+  "gex_curve": [],
+  "supports": [
+    {
+      "price": 102.42,
+      "touches": 3
+    },
+    {
+      "price": 109.39,
+      "touches": 3
+    },
+    {
+      "price": 118.19,
+      "touches": 2
+    },
+    {
+      "price": 122.0,
+      "touches": 2
+    }
+  ],
+  "resistances": [
+    {
+      "price": 158.95,
+      "touches": 2
+    },
+    {
+      "price": 178.21,
+      "touches": 4
+    },
+    {
+      "price": 191.2,
+      "touches": 3
+    },
+    {
+      "price": 195.53,
+      "touches": 3
+    }
+  ],
+  "ma": {
+    "MA20": 140.47,
+    "MA50": 161.84,
+    "MA200": 161.77
+  },
+  "high_52w": 218.65,
+  "low_52w": 94.81,
+  "expirations_used": [
+    "2026-12-04",
+    "2026-12-11",
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-02-19",
+    "2027-03-19"
+  ],
+  "occ": {
+    "as_of": "2026-12-03",
+    "stale": false,
+    "call_customer": 37573,
+    "call_firm": 4602,
+    "call_market_maker": 47533,
+    "put_customer": 33643,
+    "put_firm": 3202,
+    "put_market_maker": 48695,
+    "customer_share": 0.4064,
+    "firm_share": 0.0445,
+    "customer_pcr": 0.895,
+    "firm_pcr": 0.696,
+    "customer_total": 71216,
+    "firm_total": 7804,
+    "mm_total": 96228
+  },
+  "dex_total_bn": 0.0,
+  "expiry_gex": [
+    {
+      "expiry": "2026-12-04",
+      "dte": 1,
+      "gex_bn": 0.0,
+      "oi": 1060,
+      "share": 0.0
+    },
+    {
+      "expiry": "2026-12-11",
+      "dte": 8,
+      "gex_bn": 0.0,
+      "oi": 115,
+      "share": 0.0
+    },
+    {
+      "expiry": "2026-12-18",
+      "dte": 15,
+      "gex_bn": 0.0,
+      "oi": 40940,
+      "share": 0.3948
+    },
+    {
+      "expiry": "2027-01-15",
+      "dte": 43,
+      "gex_bn": 0.0,
+      "oi": 69123,
+      "share": 0.2184
+    },
+    {
+      "expiry": "2027-02-19",
+      "dte": 78,
+      "gex_bn": 0.0,
+      "oi": 5882,
+      "share": 0.038
+    },
+    {
+      "expiry": "2027-03-19",
+      "dte": 106,
+      "gex_bn": 0.0,
+      "oi": 10072,
+      "share": 0.3488
+    }
+  ],
+  "opex_biggest": {
+    "expiry": "2026-12-18",
+    "dte": 15,
+    "share": 0.3948,
+    "oi": 40940
+  },
+  "iv_term": [
+    {
+      "expiry": "2026-12-04",
+      "dte": 1,
+      "iv": 0.5
+    },
+    {
+      "expiry": "2026-12-11",
+      "dte": 8,
+      "iv": 0.5
+    },
+    {
+      "expiry": "2026-12-18",
+      "dte": 15,
+      "iv": 2.5454
+    },
+    {
+      "expiry": "2027-01-08",
+      "dte": 36,
+      "iv": 0.5497
+    },
+    {
+      "expiry": "2027-02-19",
+      "dte": 78,
+      "iv": 1.4038
+    },
+    {
+      "expiry": "2027-03-19",
+      "dte": 106,
+      "iv": 0.9647
+    }
+  ],
+  "expected_move": [
+    {
+      "expiry": "2026-12-04",
+      "dte": 1,
+      "move": 49.8,
+      "pct": 33.81
+    },
+    {
+      "expiry": "2026-12-11",
+      "dte": 8,
+      "move": 52.93,
+      "pct": 35.93
+    },
+    {
+      "expiry": "2026-12-18",
+      "dte": 15,
+      "move": 88.05,
+      "pct": 59.78
+    },
+    {
+      "expiry": "2027-01-08",
+      "dte": 36,
+      "move": 20.48,
+      "pct": 13.9
+    },
+    {
+      "expiry": "2027-01-15",
+      "dte": 43,
+      "move": 151.78,
+      "pct": 103.04
+    },
+    {
+      "expiry": "2027-02-19",
+      "dte": 78,
+      "move": 387.9,
+      "pct": 263.34
+    }
+  ],
+  "iv_backwardation": -0.6843,
+  "volume_mix": {
+    "0-1일": 0.155,
+    "2-7일": 0.0,
+    "8-30일": 0.4876,
+    "31일+": 0.3575
+  },
+  "pcr_dollar": 2.472,
+  "hv10": 1.1191,
+  "hv21": 0.9841,
+  "vrp10": -0.6191,
+  "vrp21": -0.4841,
+  "spot_is_live": false,
+  "prev_close": 141.16,
+  "chg_pct": 4.35,
+  "price_date": "2026-12-03",
+  "oi_lag_sessions": 0,
+  "volume_date": "2026-12-03",
+  "volume_is_live": false
+}
