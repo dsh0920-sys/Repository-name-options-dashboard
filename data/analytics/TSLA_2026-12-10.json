@@ -67,14 +67,14 @@
   "pcr_oi": 0.751,
   "pcr_vol": 0.672,
   "max_pain": {
-    "2027-01-15": 350.0,
-    "2026-12-11": 360.0
+    "2026-12-11": 360.0,
+    "2027-01-15": 350.0
   },
   "nearest_expiry": "2026-12-11",
   "biggest_oi_expiry": "2027-01-15",
   "atm_iv": 0.6167,
   "straddle_move": 8.96,
-  "skew_5pct": -0.0937,
+  "skew_5pct": 0.0,
   "gex_total_bn": 0.0,
   "gamma_flip": 347.11,
   "gex_by_strike_bn": {
@@ -502,7 +502,23 @@
     "2027-02-19",
     "2027-03-19"
   ],
-  "occ": null,
+  "occ": {
+    "as_of": "2026-12-10",
+    "stale": false,
+    "call_customer": 640791,
+    "call_firm": 3717,
+    "call_market_maker": 688728,
+    "put_customer": 366514,
+    "put_firm": 2425,
+    "put_market_maker": 481359,
+    "customer_share": 0.4613,
+    "firm_share": 0.0028,
+    "customer_pcr": 0.572,
+    "firm_pcr": 0.652,
+    "customer_total": 1007305,
+    "firm_total": 6142,
+    "mm_total": 1170087
+  },
   "dex_total_bn": -0.0,
   "expiry_gex": [
     {

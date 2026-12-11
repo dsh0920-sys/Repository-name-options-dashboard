@@ -505,7 +505,23 @@
     "2027-02-19",
     "2027-03-19"
   ],
-  "occ": null,
+  "occ": {
+    "as_of": "2026-12-10",
+    "stale": false,
+    "call_customer": 18258,
+    "call_firm": 977,
+    "call_market_maker": 19919,
+    "put_customer": 13482,
+    "put_firm": 500,
+    "put_market_maker": 15772,
+    "customer_share": 0.4606,
+    "firm_share": 0.0214,
+    "customer_pcr": 0.738,
+    "firm_pcr": 0.512,
+    "customer_total": 31740,
+    "firm_total": 1477,
+    "mm_total": 35691
+  },
   "dex_total_bn": 0.01,
   "expiry_gex": [
     {
@@ -660,7 +676,7 @@
   "volume_mix": {
     "0-1일": 0.1644,
     "2-7일": 0.0,
-    "8-30일": 0.2293,
+    "8-30일": 0.2294,
     "31일+": 0.6063
   },
   "pcr_dollar": 2.808,
