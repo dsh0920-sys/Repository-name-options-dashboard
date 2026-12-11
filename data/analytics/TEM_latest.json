@@ -1,6 +1,6 @@
 {
   "ticker": "TEM",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "spot": 54.55,
   "put_wall": 50.0,
   "call_wall": 60.0,
@@ -67,16 +67,16 @@
   "pcr_oi": 0.441,
   "pcr_vol": 0.459,
   "max_pain": {
-    "2027-01-15": 55.0,
-    "2026-12-11": 63.0
+    "2026-12-11": 63.0,
+    "2027-01-15": 55.0
   },
   "nearest_expiry": "2026-12-11",
   "biggest_oi_expiry": "2027-01-15",
-  "atm_iv": 0.8028,
+  "atm_iv": 1.135,
   "straddle_move": 2.62,
   "skew_5pct": 0.0,
   "gex_total_bn": 0.0,
-  "gamma_flip": 54.43,
+  "gamma_flip": 54.41,
   "gex_by_strike_bn": {
     "47.0": -0.0,
     "47.5": -0.0,
@@ -256,7 +256,7 @@
     },
     {
       "price": 54.41,
-      "gex_bn": -0.0
+      "gex_bn": 0.0
     },
     {
       "price": 54.55,
@@ -320,7 +320,7 @@
     },
     {
       "price": 56.6,
-      "gex_bn": 0.001
+      "gex_bn": 0.0
     },
     {
       "price": 56.73,
@@ -344,7 +344,7 @@
     },
     {
       "price": 57.41,
-      "gex_bn": 0.002
+      "gex_bn": 0.001
     },
     {
       "price": 57.55,
@@ -412,15 +412,15 @@
     },
     {
       "price": 59.73,
-      "gex_bn": 0.008
+      "gex_bn": 0.009
     },
     {
       "price": 59.87,
-      "gex_bn": 0.008
+      "gex_bn": 0.009
     },
     {
       "price": 60.0,
-      "gex_bn": 0.008
+      "gex_bn": 0.009
     }
   ],
   "supports": [
@@ -478,189 +478,189 @@
     "2027-03-19"
   ],
   "occ": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "stale": false,
-    "call_customer": 2862,
-    "call_firm": 52,
-    "call_market_maker": 6636,
-    "put_customer": 2152,
-    "put_firm": 53,
-    "put_market_maker": 2543,
-    "customer_share": 0.3507,
-    "firm_share": 0.0073,
-    "customer_pcr": 0.752,
-    "firm_pcr": 1.019,
-    "customer_total": 5014,
-    "firm_total": 105,
-    "mm_total": 9179
+    "call_customer": 9658,
+    "call_firm": 140,
+    "call_market_maker": 11714,
+    "put_customer": 3147,
+    "put_firm": 0,
+    "put_market_maker": 4207,
+    "customer_share": 0.4436,
+    "firm_share": 0.0048,
+    "customer_pcr": 0.326,
+    "firm_pcr": 0.0,
+    "customer_total": 12805,
+    "firm_total": 140,
+    "mm_total": 15921
   },
   "dex_total_bn": -0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-11",
-      "dte": 2,
+      "dte": 1,
       "gex_bn": 0.0,
       "oi": 5204,
-      "share": 0.3043
+      "share": 0.1503
     },
     {
       "expiry": "2026-12-18",
-      "dte": 9,
+      "dte": 8,
       "gex_bn": 0.0,
       "oi": 48586,
-      "share": 0.1514
+      "share": 0.1264
     },
     {
       "expiry": "2026-12-24",
-      "dte": 15,
+      "dte": 14,
       "gex_bn": 0.0,
       "oi": 2167,
       "share": 0.0138
     },
     {
       "expiry": "2027-01-08",
-      "dte": 30,
+      "dte": 29,
       "gex_bn": -0.0,
       "oi": 326,
-      "share": 0.0041
+      "share": 0.0057
     },
     {
       "expiry": "2027-01-15",
-      "dte": 37,
+      "dte": 36,
       "gex_bn": 0.0,
       "oi": 127495,
-      "share": 0.3447
+      "share": 0.4466
     },
     {
       "expiry": "2027-01-22",
-      "dte": 44,
+      "dte": 43,
       "gex_bn": -0.0,
       "oi": 32,
-      "share": 0.0006
+      "share": 0.0008
     },
     {
       "expiry": "2027-02-19",
-      "dte": 72,
+      "dte": 71,
       "gex_bn": 0.0,
       "oi": 8570,
-      "share": 0.0445
+      "share": 0.0611
     },
     {
       "expiry": "2027-03-19",
-      "dte": 100,
+      "dte": 99,
       "gex_bn": 0.0,
       "oi": 13933,
-      "share": 0.1366
+      "share": 0.1953
     }
   ],
   "opex_biggest": {
     "expiry": "2027-01-15",
-    "dte": 37,
-    "share": 0.3447,
+    "dte": 36,
+    "share": 0.4466,
     "oi": 127495
   },
   "iv_term": [
     {
       "expiry": "2026-12-11",
-      "dte": 2,
-      "iv": 0.8028
+      "dte": 1,
+      "iv": 1.135
     },
     {
       "expiry": "2026-12-18",
-      "dte": 9,
-      "iv": 0.8201
+      "dte": 8,
+      "iv": 0.8697
     },
     {
       "expiry": "2026-12-24",
-      "dte": 15,
-      "iv": 0.8068
+      "dte": 14,
+      "iv": 0.8351
     },
     {
       "expiry": "2027-01-08",
-      "dte": 30,
-      "iv": 0.8292
+      "dte": 29,
+      "iv": 0.8433
     },
     {
       "expiry": "2027-01-15",
-      "dte": 37,
-      "iv": 0.792
+      "dte": 36,
+      "iv": 0.8028
     },
     {
       "expiry": "2027-01-22",
-      "dte": 44,
-      "iv": 0.7439
+      "dte": 43,
+      "iv": 0.7524
     },
     {
       "expiry": "2027-01-29",
-      "dte": 51,
-      "iv": 0.7811
+      "dte": 50,
+      "iv": 0.7889
     },
     {
       "expiry": "2027-02-19",
-      "dte": 72,
-      "iv": 0.7771
+      "dte": 71,
+      "iv": 0.7825
     },
     {
       "expiry": "2027-03-19",
-      "dte": 100,
-      "iv": 0.788
+      "dte": 99,
+      "iv": 0.7919
     }
   ],
   "expected_move": [
     {
       "expiry": "2026-12-11",
-      "dte": 2,
+      "dte": 1,
       "move": 2.62,
       "pct": 4.8
     },
     {
       "expiry": "2026-12-18",
-      "dte": 9,
+      "dte": 8,
       "move": 5.63,
       "pct": 10.32
     },
     {
       "expiry": "2026-12-24",
-      "dte": 15,
+      "dte": 14,
       "move": 7.14,
       "pct": 13.09
     },
     {
       "expiry": "2027-01-08",
-      "dte": 30,
+      "dte": 29,
       "move": 10.35,
       "pct": 18.97
     },
     {
       "expiry": "2027-01-15",
-      "dte": 37,
+      "dte": 36,
       "move": 10.97,
       "pct": 20.11
     },
     {
       "expiry": "2027-01-22",
-      "dte": 44,
+      "dte": 43,
       "move": 12.45,
       "pct": 22.82
     }
   ],
-  "iv_backwardation": 0.0294,
+  "iv_backwardation": 0.2146,
   "volume_mix": {
-    "0-1일": 0.0,
-    "2-7일": 0.1576,
+    "0-1일": 0.1576,
+    "2-7일": 0.0,
     "8-30일": 0.4578,
     "31일+": 0.3846
   },
   "pcr_dollar": 3.796,
   "hv10": 0.8433,
   "hv21": 0.8148,
-  "vrp10": -0.0405,
-  "vrp21": -0.012,
+  "vrp10": 0.2917,
+  "vrp21": 0.3202,
   "spot_is_live": false,
   "prev_close": 62.25,
   "chg_pct": -12.37,
   "price_date": "2026-12-10",
-  "oi_lag_sessions": 1,
+  "oi_lag_sessions": 0,
   "volume_date": "2026-12-10",
   "volume_is_live": false
 }
