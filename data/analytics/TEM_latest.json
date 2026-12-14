@@ -11,27 +11,27 @@
     },
     {
       "strike": 55.0,
-      "oi": 9102
+      "oi": 9019
     },
     {
       "strike": 60.0,
-      "oi": 5784
+      "oi": 5618
     },
     {
       "strike": 52.0,
-      "oi": 200
+      "oi": 197
+    },
+    {
+      "strike": 54.0,
+      "oi": 144
     },
     {
       "strike": 58.0,
       "oi": 135
     },
     {
-      "strike": 54.0,
-      "oi": 131
-    },
-    {
-      "strike": 48.0,
-      "oi": 114
+      "strike": 59.0,
+      "oi": 116
     }
   ],
   "top_call_oi": [
@@ -41,11 +41,11 @@
     },
     {
       "strike": 55.0,
-      "oi": 5031
+      "oi": 5036
     },
     {
       "strike": 50.0,
-      "oi": 2119
+      "oi": 2126
     },
     {
       "strike": 63.0,
@@ -64,11 +64,11 @@
       "oi": 161
     }
   ],
-  "pcr_oi": 0.443,
+  "pcr_oi": 0.444,
   "pcr_vol": 0.812,
   "max_pain": {
-    "2026-12-18": 65.0,
-    "2027-01-15": 55.0
+    "2027-01-15": 55.0,
+    "2026-12-18": 65.0
   },
   "nearest_expiry": "2026-12-18",
   "biggest_oi_expiry": "2027-01-15",
@@ -76,7 +76,7 @@
   "straddle_move": 4.77,
   "skew_5pct": 0.0,
   "gex_total_bn": 0.0,
-  "gamma_flip": 54.92,
+  "gamma_flip": 54.94,
   "gex_by_strike_bn": {
     "47.0": -0.0,
     "48.0": -0.0,
@@ -469,52 +469,36 @@
     "2027-02-19",
     "2027-03-19"
   ],
-  "occ": {
-    "as_of": "2026-12-11",
-    "stale": false,
-    "call_customer": 10570,
-    "call_firm": 0,
-    "call_market_maker": 12934,
-    "put_customer": 3679,
-    "put_firm": 0,
-    "put_market_maker": 4249,
-    "customer_share": 0.4533,
-    "firm_share": 0.0,
-    "customer_pcr": 0.348,
-    "firm_pcr": 0.0,
-    "customer_total": 14249,
-    "firm_total": 0,
-    "mm_total": 17183
-  },
+  "occ": null,
   "dex_total_bn": -0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-18",
       "dte": 7,
       "gex_bn": 0.0,
-      "oi": 48355,
-      "share": 0.3039
+      "oi": 48392,
+      "share": 0.2848
     },
     {
       "expiry": "2026-12-24",
       "dte": 13,
       "gex_bn": 0.0,
-      "oi": 2213,
-      "share": 0.1262
+      "oi": 2262,
+      "share": 0.132
     },
     {
       "expiry": "2027-01-08",
       "dte": 28,
       "gex_bn": 0.0,
-      "oi": 337,
-      "share": 0.0022
+      "oi": 332,
+      "share": 0.0024
     },
     {
       "expiry": "2027-01-15",
       "dte": 35,
       "gex_bn": 0.0,
-      "oi": 127495,
-      "share": 0.3799
+      "oi": 127356,
+      "share": 0.384
     },
     {
       "expiry": "2027-01-22",
@@ -524,25 +508,32 @@
       "share": 0.0001
     },
     {
+      "expiry": "2027-01-29",
+      "dte": 49,
+      "gex_bn": -0.0,
+      "oi": 2,
+      "share": 0.0
+    },
+    {
       "expiry": "2027-02-19",
       "dte": 70,
       "gex_bn": 0.0,
-      "oi": 8570,
-      "share": 0.1291
+      "oi": 8622,
+      "share": 0.1354
     },
     {
       "expiry": "2027-03-19",
       "dte": 98,
       "gex_bn": -0.0,
-      "oi": 13961,
-      "share": 0.0587
+      "oi": 13957,
+      "share": 0.0615
     }
   ],
   "opex_biggest": {
     "expiry": "2027-01-15",
     "dte": 35,
-    "share": 0.3799,
-    "oi": 127495
+    "share": 0.384,
+    "oi": 127356
   },
   "iv_term": [
     {
