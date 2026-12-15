@@ -65,7 +65,7 @@
     }
   ],
   "pcr_oi": 0.625,
-  "pcr_vol": 1.236,
+  "pcr_vol": 1.235,
   "max_pain": {
     "2026-12-18": 30.0,
     "2027-01-15": 30.0
@@ -470,7 +470,23 @@
     "2027-01-29",
     "2027-03-19"
   ],
-  "occ": null,
+  "occ": {
+    "as_of": "2026-12-14",
+    "stale": false,
+    "call_customer": 29104,
+    "call_firm": 5,
+    "call_market_maker": 31289,
+    "put_customer": 20769,
+    "put_firm": 797,
+    "put_market_maker": 26112,
+    "customer_share": 0.4615,
+    "firm_share": 0.0074,
+    "customer_pcr": 0.714,
+    "firm_pcr": 159.4,
+    "customer_total": 49873,
+    "firm_total": 802,
+    "mm_total": 57401
+  },
   "dex_total_bn": -0.0,
   "expiry_gex": [
     {
@@ -607,11 +623,11 @@
   "iv_backwardation": 0.2061,
   "volume_mix": {
     "0-1일": 0.0,
-    "2-7일": 0.6492,
+    "2-7일": 0.649,
     "8-30일": 0.1139,
-    "31일+": 0.2369
+    "31일+": 0.2371
   },
-  "pcr_dollar": 11.257,
+  "pcr_dollar": 11.149,
   "hv10": 1.2786,
   "hv21": 1.1868,
   "vrp10": -0.0843,
