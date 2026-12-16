@@ -6,11 +6,11 @@
   "call_wall": null,
   "top_put_oi": [],
   "top_call_oi": [],
-  "pcr_oi": 0.543,
+  "pcr_oi": 0.541,
   "pcr_vol": 0.423,
   "max_pain": {
-    "2027-01-15": 25.0,
-    "2026-12-18": 17.0
+    "2026-12-18": 17.0,
+    "2027-01-15": 25.0
   },
   "nearest_expiry": "2026-12-18",
   "biggest_oi_expiry": "2027-01-15",
@@ -40,58 +40,42 @@
     "2027-02-19",
     "2027-03-19"
   ],
-  "occ": {
-    "as_of": "2026-12-15",
-    "stale": false,
-    "call_customer": 134757,
-    "call_firm": 550,
-    "call_market_maker": 152239,
-    "put_customer": 93039,
-    "put_firm": 3300,
-    "put_market_maker": 99807,
-    "customer_share": 0.471,
-    "firm_share": 0.008,
-    "customer_pcr": 0.69,
-    "firm_pcr": 6.0,
-    "customer_total": 227796,
-    "firm_total": 3850,
-    "mm_total": 252046
-  },
+  "occ": null,
   "dex_total_bn": 0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-18",
       "dte": 3,
       "gex_bn": 0.0,
-      "oi": 517525,
+      "oi": 518391,
       "share": 0.0
     },
     {
       "expiry": "2026-12-24",
       "dte": 9,
       "gex_bn": 0.0,
-      "oi": 35813,
+      "oi": 36226,
       "share": 0.0
     },
     {
       "expiry": "2027-01-08",
       "dte": 24,
       "gex_bn": 0.0,
-      "oi": 9137,
+      "oi": 11416,
       "share": 0.0
     },
     {
       "expiry": "2027-01-15",
       "dte": 31,
       "gex_bn": 0.0,
-      "oi": 824911,
+      "oi": 828186,
       "share": 0.0
     },
     {
       "expiry": "2027-01-22",
       "dte": 38,
       "gex_bn": 0.0,
-      "oi": 1113,
+      "oi": 1514,
       "share": 0.0
     },
     {
@@ -105,14 +89,14 @@
       "expiry": "2027-02-19",
       "dte": 66,
       "gex_bn": 0.0,
-      "oi": 151700,
+      "oi": 151516,
       "share": 0.0
     },
     {
       "expiry": "2027-03-19",
       "dte": 94,
       "gex_bn": 0.0,
-      "oi": 208064,
+      "oi": 208764,
       "share": 0.0
     }
   ],
@@ -120,7 +104,7 @@
     "expiry": "2026-12-18",
     "dte": 3,
     "share": 0.0,
-    "oi": 517525
+    "oi": 518391
   },
   "iv_term": [
     {
