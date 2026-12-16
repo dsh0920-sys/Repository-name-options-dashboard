@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "spot": NaN,
   "put_wall": null,
   "call_wall": null,
@@ -41,76 +41,76 @@
     "2027-03-19"
   ],
   "occ": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "stale": false,
-    "call_customer": 102604,
-    "call_firm": 2894,
-    "call_market_maker": 134986,
-    "put_customer": 49306,
-    "put_firm": 3149,
-    "put_market_maker": 98899,
-    "customer_share": 0.3877,
-    "firm_share": 0.0154,
-    "customer_pcr": 0.481,
-    "firm_pcr": 1.088,
-    "customer_total": 151910,
-    "firm_total": 6043,
-    "mm_total": 233885
+    "call_customer": 95093,
+    "call_firm": 4841,
+    "call_market_maker": 114586,
+    "put_customer": 43914,
+    "put_firm": 5956,
+    "put_market_maker": 70020,
+    "customer_share": 0.4157,
+    "firm_share": 0.0323,
+    "customer_pcr": 0.462,
+    "firm_pcr": 1.23,
+    "customer_total": 139007,
+    "firm_total": 10797,
+    "mm_total": 184606
   },
   "dex_total_bn": 0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-18",
-      "dte": 4,
+      "dte": 3,
       "gex_bn": 0.0,
       "oi": 403353,
       "share": 0.0
     },
     {
       "expiry": "2026-12-24",
-      "dte": 10,
+      "dte": 9,
       "gex_bn": 0.0,
       "oi": 19314,
       "share": 0.0
     },
     {
       "expiry": "2027-01-08",
-      "dte": 25,
+      "dte": 24,
       "gex_bn": 0.0,
       "oi": 7262,
       "share": 0.0
     },
     {
       "expiry": "2027-01-15",
-      "dte": 32,
+      "dte": 31,
       "gex_bn": 0.0,
       "oi": 531752,
       "share": 0.0
     },
     {
       "expiry": "2027-01-22",
-      "dte": 39,
+      "dte": 38,
       "gex_bn": 0.0,
       "oi": 3563,
       "share": 0.0
     },
     {
       "expiry": "2027-01-29",
-      "dte": 46,
+      "dte": 45,
       "gex_bn": 0.0,
       "oi": 455,
       "share": 0.0
     },
     {
       "expiry": "2027-02-19",
-      "dte": 67,
+      "dte": 66,
       "gex_bn": 0.0,
       "oi": 105566,
       "share": 0.0
     },
     {
       "expiry": "2027-03-19",
-      "dte": 95,
+      "dte": 94,
       "gex_bn": 0.0,
       "oi": 156661,
       "share": 0.0
@@ -118,86 +118,86 @@
   ],
   "opex_biggest": {
     "expiry": "2026-12-18",
-    "dte": 4,
+    "dte": 3,
     "share": 0.0,
     "oi": 403353
   },
   "iv_term": [
     {
       "expiry": "2026-12-18",
-      "dte": 4,
+      "dte": 3,
       "iv": 0.5
     },
     {
       "expiry": "2026-12-24",
-      "dte": 10,
+      "dte": 9,
       "iv": 0.5
     },
     {
       "expiry": "2027-01-08",
-      "dte": 25,
+      "dte": 24,
       "iv": 0.125
     },
     {
       "expiry": "2027-01-15",
-      "dte": 32,
+      "dte": 31,
       "iv": 0.25
     },
     {
       "expiry": "2027-01-22",
-      "dte": 39,
+      "dte": 38,
       "iv": 0.0625
     },
     {
       "expiry": "2027-01-29",
-      "dte": 46,
+      "dte": 45,
       "iv": 0.0625
     },
     {
       "expiry": "2027-02-19",
-      "dte": 67,
+      "dte": 66,
       "iv": 0.125
     },
     {
       "expiry": "2027-03-19",
-      "dte": 95,
+      "dte": 94,
       "iv": 0.125
     }
   ],
   "expected_move": [
     {
       "expiry": "2026-12-18",
-      "dte": 4,
+      "dte": 3,
       "move": 164.57,
       "pct": NaN
     },
     {
       "expiry": "2026-12-24",
-      "dte": 10,
+      "dte": 9,
       "move": 47.47,
       "pct": NaN
     },
     {
       "expiry": "2027-01-08",
-      "dte": 25,
+      "dte": 24,
       "move": 27.01,
       "pct": NaN
     },
     {
       "expiry": "2027-01-15",
-      "dte": 32,
+      "dte": 31,
       "move": 50.86,
       "pct": NaN
     },
     {
       "expiry": "2027-01-22",
-      "dte": 39,
+      "dte": 38,
       "move": 30.54,
       "pct": NaN
     },
     {
       "expiry": "2027-01-29",
-      "dte": 46,
+      "dte": 45,
       "move": 34.63,
       "pct": NaN
     }
@@ -218,7 +218,7 @@
   "prev_close": 175.89,
   "chg_pct": NaN,
   "price_date": "2026-12-15",
-  "oi_lag_sessions": 1,
+  "oi_lag_sessions": 0,
   "volume_date": "2026-12-15",
   "volume_is_live": false
 }
