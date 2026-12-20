@@ -67,8 +67,8 @@
   "pcr_oi": 0.977,
   "pcr_vol": 0.575,
   "max_pain": {
-    "2027-01-15": 155.0,
-    "2026-12-24": 131.0
+    "2026-12-24": 131.0,
+    "2027-01-15": 155.0
   },
   "nearest_expiry": "2026-12-24",
   "biggest_oi_expiry": "2027-01-15",
@@ -526,7 +526,23 @@
     "2027-03-19",
     "2027-04-16"
   ],
-  "occ": null,
+  "occ": {
+    "as_of": "2026-12-18",
+    "stale": false,
+    "call_customer": 183474,
+    "call_firm": 771,
+    "call_market_maker": 188817,
+    "put_customer": 67133,
+    "put_firm": 3566,
+    "put_market_maker": 75817,
+    "customer_share": 0.4823,
+    "firm_share": 0.0083,
+    "customer_pcr": 0.366,
+    "firm_pcr": 4.625,
+    "customer_total": 250607,
+    "firm_total": 4337,
+    "mm_total": 264634
+  },
   "dex_total_bn": -1.12,
   "expiry_gex": [
     {
@@ -688,8 +704,8 @@
   "volume_mix": {
     "0-1일": 0.0,
     "2-7일": 0.0461,
-    "8-30일": 0.7524,
-    "31일+": 0.2015
+    "8-30일": 0.7525,
+    "31일+": 0.2014
   },
   "pcr_dollar": 0.823,
   "hv10": 0.7252,
