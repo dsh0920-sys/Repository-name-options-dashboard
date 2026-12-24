@@ -9,14 +9,14 @@
   "pcr_oi": 0.521,
   "pcr_vol": 0.424,
   "max_pain": {
-    "2027-01-15": 22.0,
-    "2026-12-24": 13.5
+    "2026-12-24": 13.5,
+    "2027-01-15": 22.0
   },
   "nearest_expiry": "2026-12-24",
   "biggest_oi_expiry": "2027-01-15",
-  "atm_iv": 0.0,
-  "straddle_move": 11.59,
-  "skew_5pct": -31.5625,
+  "atm_iv": 0.5,
+  "straddle_move": 11.54,
+  "skew_5pct": 0.375,
   "gex_total_bn": 0.0,
   "gamma_flip": null,
   "gex_by_strike_bn": {},
@@ -64,63 +64,63 @@
       "expiry": "2026-12-24",
       "dte": 2,
       "gex_bn": 0.0,
-      "oi": 62210,
+      "oi": 87031,
       "share": 0.0
     },
     {
       "expiry": "2026-12-31",
       "dte": 9,
       "gex_bn": 0.0,
-      "oi": 65852,
+      "oi": 67004,
       "share": 0.0
     },
     {
       "expiry": "2027-01-08",
       "dte": 17,
       "gex_bn": 0.0,
-      "oi": 25231,
+      "oi": 22704,
       "share": 0.0
     },
     {
       "expiry": "2027-01-15",
       "dte": 24,
       "gex_bn": 0.0,
-      "oi": 863909,
+      "oi": 879639,
       "share": 0.0
     },
     {
       "expiry": "2027-01-22",
       "dte": 31,
       "gex_bn": 0.0,
-      "oi": 9075,
+      "oi": 7247,
       "share": 0.0
     },
     {
       "expiry": "2027-01-29",
       "dte": 38,
       "gex_bn": 0.0,
-      "oi": 9974,
+      "oi": 8993,
       "share": 0.0
     },
     {
       "expiry": "2027-02-19",
       "dte": 59,
       "gex_bn": 0.0,
-      "oi": 236962,
+      "oi": 186378,
       "share": 0.0
     },
     {
       "expiry": "2027-03-19",
       "dte": 87,
       "gex_bn": 0.0,
-      "oi": 320277,
+      "oi": 212467,
       "share": 0.0
     },
     {
       "expiry": "2027-04-16",
       "dte": 115,
       "gex_bn": 0.0,
-      "oi": 105281,
+      "oi": 79115,
       "share": 0.0
     }
   ],
@@ -128,74 +128,94 @@
     "expiry": "2026-12-24",
     "dte": 2,
     "share": 0.0,
-    "oi": 62210
+    "oi": 87031
   },
   "iv_term": [
     {
+      "expiry": "2026-12-24",
+      "dte": 2,
+      "iv": 0.5
+    },
+    {
+      "expiry": "2026-12-31",
+      "dte": 9,
+      "iv": 0.5
+    },
+    {
+      "expiry": "2027-01-08",
+      "dte": 17,
+      "iv": 0.5
+    },
+    {
+      "expiry": "2027-01-15",
+      "dte": 24,
+      "iv": 0.5
+    },
+    {
       "expiry": "2027-01-22",
       "dte": 31,
-      "iv": 0.8789
+      "iv": 0.5
     },
     {
       "expiry": "2027-01-29",
       "dte": 38,
-      "iv": 2.082
+      "iv": 0.5
     },
     {
       "expiry": "2027-02-19",
       "dte": 59,
-      "iv": 2.6875
+      "iv": 0.5
     },
     {
       "expiry": "2027-03-19",
       "dte": 87,
-      "iv": 1.6406
+      "iv": 0.5
     },
     {
       "expiry": "2027-04-16",
       "dte": 115,
-      "iv": 1.8984
+      "iv": 0.5
     }
   ],
   "expected_move": [
     {
       "expiry": "2026-12-24",
       "dte": 2,
-      "move": 11.59,
+      "move": 11.54,
       "pct": NaN
     },
     {
       "expiry": "2026-12-31",
       "dte": 9,
-      "move": 11.58,
+      "move": 11.41,
       "pct": NaN
     },
     {
       "expiry": "2027-01-08",
       "dte": 17,
-      "move": 9.39,
+      "move": 12.07,
       "pct": NaN
     },
     {
       "expiry": "2027-01-15",
       "dte": 24,
-      "move": 11.51,
+      "move": 11.41,
       "pct": NaN
     },
     {
       "expiry": "2027-01-22",
       "dte": 31,
-      "move": 5.76,
+      "move": 6.91,
       "pct": NaN
     },
     {
       "expiry": "2027-01-29",
       "dte": 38,
-      "move": 6.7,
+      "move": 6.48,
       "pct": NaN
     }
   ],
-  "iv_backwardation": null,
+  "iv_backwardation": 0.0,
   "volume_mix": {
     "0-1일": 0.0,
     "2-7일": 0.217,
@@ -205,8 +225,8 @@
   "pcr_dollar": 3.02,
   "hv10": 1.1505,
   "hv21": 1.3564,
-  "vrp10": -0.2716,
-  "vrp21": -0.4775,
+  "vrp10": -0.6505,
+  "vrp21": -0.8564,
   "spot_is_live": false,
   "prev_close": 12.34,
   "chg_pct": NaN,
