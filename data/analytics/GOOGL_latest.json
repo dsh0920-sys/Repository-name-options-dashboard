@@ -67,14 +67,14 @@
   "pcr_oi": 0.653,
   "pcr_vol": 0.405,
   "max_pain": {
-    "2026-12-24": 280.0,
-    "2027-01-15": 285.0
+    "2027-01-15": 285.0,
+    "2026-12-24": 280.0
   },
   "nearest_expiry": "2026-12-24",
   "biggest_oi_expiry": "2027-01-15",
   "atm_iv": 0.0438,
   "straddle_move": 0.65,
-  "skew_5pct": -0.1265,
+  "skew_5pct": 0.0391,
   "gex_total_bn": 0.44,
   "gamma_flip": 274.66,
   "gex_by_strike_bn": {
@@ -692,19 +692,19 @@
   "volume_mix": {
     "0-1일": 0.3845,
     "2-7일": 0.1447,
-    "8-30일": 0.3685,
+    "8-30일": 0.3684,
     "31일+": 0.1023
   },
-  "pcr_dollar": 1.099,
+  "pcr_dollar": 1.098,
   "hv10": 0.3177,
   "hv21": 0.4018,
   "vrp10": -0.2739,
   "vrp21": -0.358,
-  "spot_is_live": true,
+  "spot_is_live": false,
   "prev_close": 289.42,
   "chg_pct": 1.21,
   "price_date": "2026-12-24",
   "oi_lag_sessions": 1,
   "volume_date": "2026-12-24",
-  "volume_is_live": true
+  "volume_is_live": false
 }
