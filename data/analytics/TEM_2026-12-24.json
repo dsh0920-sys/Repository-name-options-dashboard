@@ -67,14 +67,14 @@
   "pcr_oi": 0.449,
   "pcr_vol": 1.023,
   "max_pain": {
-    "2027-01-15": 55.0,
-    "2026-12-31": 60.0
+    "2026-12-31": 60.0,
+    "2027-01-15": 55.0
   },
   "nearest_expiry": "2026-12-31",
   "biggest_oi_expiry": "2027-01-15",
   "atm_iv": 0.5231,
   "straddle_move": 3.87,
-  "skew_5pct": -0.0278,
+  "skew_5pct": -0.0312,
   "gex_total_bn": 0.0,
   "gamma_flip": null,
   "gex_by_strike_bn": {
@@ -102,11 +102,11 @@
   "gex_curve": [
     {
       "price": 60.08,
-      "gex_bn": 0.001
+      "gex_bn": 0.002
     },
     {
       "price": 60.25,
-      "gex_bn": 0.001
+      "gex_bn": 0.002
     },
     {
       "price": 60.41,
@@ -234,15 +234,15 @@
     },
     {
       "price": 65.57,
-      "gex_bn": 0.003
+      "gex_bn": 0.002
     },
     {
       "price": 65.74,
-      "gex_bn": 0.003
+      "gex_bn": 0.002
     },
     {
       "price": 65.9,
-      "gex_bn": 0.003
+      "gex_bn": 0.002
     },
     {
       "price": 66.07,
@@ -498,36 +498,36 @@
       "expiry": "2026-12-31",
       "dte": 7,
       "gex_bn": 0.0,
-      "oi": 8567,
-      "share": 0.0906
+      "oi": 8519,
+      "share": 0.0835
     },
     {
       "expiry": "2027-01-08",
       "dte": 15,
       "gex_bn": 0.0,
       "oi": 3050,
-      "share": 0.0142
+      "share": 0.0139
     },
     {
       "expiry": "2027-01-15",
       "dte": 22,
       "gex_bn": 0.004,
       "oi": 146837,
-      "share": 0.6979
+      "share": 0.7053
     },
     {
       "expiry": "2027-01-22",
       "dte": 29,
       "gex_bn": 0.0,
       "oi": 1015,
-      "share": 0.0053
+      "share": 0.0052
     },
     {
       "expiry": "2027-01-29",
       "dte": 36,
       "gex_bn": 0.0,
       "oi": 1019,
-      "share": 0.005
+      "share": 0.0049
     },
     {
       "expiry": "2027-02-19",
@@ -548,13 +548,13 @@
       "dte": 113,
       "gex_bn": 0.0,
       "oi": 11250,
-      "share": 0.067
+      "share": 0.0671
     }
   ],
   "opex_biggest": {
     "expiry": "2027-01-15",
     "dte": 22,
-    "share": 0.6979,
+    "share": 0.7053,
     "oi": 146837
   },
   "iv_term": [
