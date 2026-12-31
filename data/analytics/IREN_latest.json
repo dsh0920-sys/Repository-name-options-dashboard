@@ -1,6 +1,6 @@
 {
   "ticker": "IREN",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "spot": 13.04,
   "put_wall": 12.0,
   "call_wall": 14.0,
@@ -67,16 +67,16 @@
   "pcr_oi": 0.502,
   "pcr_vol": 0.424,
   "max_pain": {
-    "2026-12-31": 13.5,
-    "2027-01-15": 20.0
+    "2027-01-15": 20.0,
+    "2026-12-31": 13.5
   },
   "nearest_expiry": "2026-12-31",
   "biggest_oi_expiry": "2027-01-15",
-  "atm_iv": 0.7922,
+  "atm_iv": 1.1204,
   "straddle_move": 0.61,
   "skew_5pct": 0.0,
   "gex_total_bn": 0.0,
-  "gamma_flip": 12.97,
+  "gamma_flip": 12.98,
   "gex_by_strike_bn": {
     "11.5": -0.0,
     "12.0": -0.0,
@@ -88,7 +88,7 @@
   "gex_curve": [
     {
       "price": 11.77,
-      "gex_bn": -0.006
+      "gex_bn": -0.007
     },
     {
       "price": 11.8,
@@ -100,7 +100,7 @@
     },
     {
       "price": 11.87,
-      "gex_bn": -0.007
+      "gex_bn": -0.008
     },
     {
       "price": 11.9,
@@ -120,7 +120,7 @@
     },
     {
       "price": 12.03,
-      "gex_bn": -0.007
+      "gex_bn": -0.008
     },
     {
       "price": 12.06,
@@ -168,11 +168,11 @@
     },
     {
       "price": 12.42,
-      "gex_bn": -0.004
+      "gex_bn": -0.005
     },
     {
       "price": 12.45,
-      "gex_bn": -0.004
+      "gex_bn": -0.005
     },
     {
       "price": 12.49,
@@ -184,7 +184,7 @@
     },
     {
       "price": 12.55,
-      "gex_bn": -0.003
+      "gex_bn": -0.004
     },
     {
       "price": 12.58,
@@ -204,7 +204,7 @@
     },
     {
       "price": 12.71,
-      "gex_bn": -0.002
+      "gex_bn": -0.001
     },
     {
       "price": 12.75,
@@ -220,7 +220,7 @@
     },
     {
       "price": 12.84,
-      "gex_bn": -0.001
+      "gex_bn": -0.0
     },
     {
       "price": 12.88,
@@ -236,7 +236,7 @@
     },
     {
       "price": 12.97,
-      "gex_bn": 0.0
+      "gex_bn": -0.0
     },
     {
       "price": 13.01,
@@ -252,11 +252,11 @@
     },
     {
       "price": 13.11,
-      "gex_bn": 0.001
+      "gex_bn": 0.0
     },
     {
       "price": 13.14,
-      "gex_bn": 0.001
+      "gex_bn": 0.0
     },
     {
       "price": 13.17,
@@ -276,7 +276,7 @@
     },
     {
       "price": 13.3,
-      "gex_bn": 0.002
+      "gex_bn": 0.001
     },
     {
       "price": 13.33,
@@ -288,7 +288,7 @@
     },
     {
       "price": 13.4,
-      "gex_bn": 0.003
+      "gex_bn": 0.002
     },
     {
       "price": 13.43,
@@ -320,7 +320,7 @@
     },
     {
       "price": 13.66,
-      "gex_bn": 0.004
+      "gex_bn": 0.005
     },
     {
       "price": 13.69,
@@ -340,15 +340,15 @@
     },
     {
       "price": 13.82,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 13.85,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 13.89,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 13.92,
@@ -368,19 +368,19 @@
     },
     {
       "price": 14.05,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 14.08,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 14.12,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 14.15,
-      "gex_bn": 0.005
+      "gex_bn": 0.006
     },
     {
       "price": 14.18,
@@ -392,11 +392,11 @@
     },
     {
       "price": 14.25,
-      "gex_bn": 0.004
+      "gex_bn": 0.005
     },
     {
       "price": 14.28,
-      "gex_bn": 0.004
+      "gex_bn": 0.005
     },
     {
       "price": 14.31,
@@ -462,196 +462,196 @@
     "2027-04-16"
   ],
   "occ": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "stale": false,
-    "call_customer": 142459,
-    "call_firm": 4301,
-    "call_market_maker": 168466,
-    "put_customer": 46702,
-    "put_firm": 0,
-    "put_market_maker": 57640,
-    "customer_share": 0.4508,
-    "firm_share": 0.0103,
-    "customer_pcr": 0.328,
-    "firm_pcr": 0.0,
-    "customer_total": 189161,
-    "firm_total": 4301,
-    "mm_total": 226106
+    "call_customer": 144294,
+    "call_firm": 3703,
+    "call_market_maker": 161561,
+    "put_customer": 50379,
+    "put_firm": 8273,
+    "put_market_maker": 66686,
+    "customer_share": 0.4476,
+    "firm_share": 0.0275,
+    "customer_pcr": 0.349,
+    "firm_pcr": 2.234,
+    "customer_total": 194673,
+    "firm_total": 11976,
+    "mm_total": 228247
   },
   "dex_total_bn": 0.0,
   "expiry_gex": [
     {
       "expiry": "2026-12-31",
-      "dte": 2,
-      "gex_bn": -0.012,
+      "dte": 1,
+      "gex_bn": -0.007,
       "oi": 112041,
-      "share": 0.9847
+      "share": 0.9781
     },
     {
       "expiry": "2027-01-08",
-      "dte": 10,
+      "dte": 9,
       "gex_bn": 0.0,
       "oi": 35670,
       "share": 0.0004
     },
     {
       "expiry": "2027-01-15",
-      "dte": 17,
+      "dte": 16,
       "gex_bn": 0.0,
       "oi": 891537,
-      "share": 0.0119
+      "share": 0.0169
     },
     {
       "expiry": "2027-01-22",
-      "dte": 24,
+      "dte": 23,
       "gex_bn": -0.0,
       "oi": 13428,
-      "share": 0.0004
+      "share": 0.0006
     },
     {
       "expiry": "2027-01-29",
-      "dte": 31,
+      "dte": 30,
       "gex_bn": 0.0,
       "oi": 13176,
-      "share": 0.0001
+      "share": 0.0002
     },
     {
       "expiry": "2027-02-05",
-      "dte": 38,
+      "dte": 37,
       "gex_bn": 0.0,
       "oi": 348,
       "share": 0.0
     },
     {
       "expiry": "2027-02-19",
-      "dte": 52,
+      "dte": 51,
       "gex_bn": 0.0,
       "oi": 194594,
-      "share": 0.001
+      "share": 0.0016
     },
     {
       "expiry": "2027-03-19",
-      "dte": 80,
+      "dte": 79,
       "gex_bn": 0.0,
       "oi": 249127,
-      "share": 0.0008
+      "share": 0.0013
     },
     {
       "expiry": "2027-04-16",
-      "dte": 108,
+      "dte": 107,
       "gex_bn": -0.0,
       "oi": 89303,
-      "share": 0.0006
+      "share": 0.0009
     }
   ],
   "opex_biggest": {
     "expiry": "2026-12-31",
-    "dte": 2,
-    "share": 0.9847,
+    "dte": 1,
+    "share": 0.9781,
     "oi": 112041
   },
   "iv_term": [
     {
       "expiry": "2026-12-31",
-      "dte": 2,
-      "iv": 0.7922
+      "dte": 1,
+      "iv": 1.1204
     },
     {
       "expiry": "2027-01-08",
-      "dte": 10,
-      "iv": 0.99
+      "dte": 9,
+      "iv": 1.0435
     },
     {
       "expiry": "2027-01-15",
-      "dte": 17,
-      "iv": 1.0871
+      "dte": 16,
+      "iv": 1.1205
     },
     {
       "expiry": "2027-01-22",
-      "dte": 24,
-      "iv": 1.0479
+      "dte": 23,
+      "iv": 1.0704
     },
     {
       "expiry": "2027-01-29",
-      "dte": 31,
-      "iv": 1.0963
+      "dte": 30,
+      "iv": 1.1143
     },
     {
       "expiry": "2027-02-05",
-      "dte": 38,
-      "iv": 1.1696
+      "dte": 37,
+      "iv": 1.1853
     },
     {
       "expiry": "2027-02-19",
-      "dte": 52,
-      "iv": 1.2045
+      "dte": 51,
+      "iv": 1.2161
     },
     {
       "expiry": "2027-03-19",
-      "dte": 80,
-      "iv": 1.1922
+      "dte": 79,
+      "iv": 1.1996
     },
     {
       "expiry": "2027-04-16",
-      "dte": 108,
-      "iv": 1.1522
+      "dte": 107,
+      "iv": 1.1575
     }
   ],
   "expected_move": [
     {
       "expiry": "2026-12-31",
-      "dte": 2,
+      "dte": 1,
       "move": 0.61,
       "pct": 4.68
     },
     {
       "expiry": "2027-01-08",
-      "dte": 10,
+      "dte": 9,
       "move": 1.7,
       "pct": 13.04
     },
     {
       "expiry": "2027-01-15",
-      "dte": 17,
+      "dte": 16,
       "move": 2.43,
       "pct": 18.63
     },
     {
       "expiry": "2027-01-22",
-      "dte": 24,
+      "dte": 23,
       "move": 2.78,
       "pct": 21.32
     },
     {
       "expiry": "2027-01-29",
-      "dte": 31,
+      "dte": 30,
       "move": 3.3,
       "pct": 25.31
     },
     {
       "expiry": "2027-02-05",
-      "dte": 38,
+      "dte": 37,
       "move": 3.89,
       "pct": 29.83
     }
   ],
-  "iv_backwardation": -0.2919,
+  "iv_backwardation": -0.1091,
   "volume_mix": {
-    "0-1일": 0.0,
-    "2-7일": 0.3264,
-    "8-30일": 0.4455,
-    "31일+": 0.2281
+    "0-1일": 0.3264,
+    "2-7일": 0.0,
+    "8-30일": 0.4682,
+    "31일+": 0.2054
   },
   "pcr_dollar": 3.743,
   "hv10": 0.9949,
   "hv21": 1.048,
-  "vrp10": -0.2027,
-  "vrp21": -0.2558,
+  "vrp10": 0.1255,
+  "vrp21": 0.0724,
   "spot_is_live": false,
   "prev_close": 14.12,
   "chg_pct": -7.65,
   "price_date": "2026-12-30",
-  "oi_lag_sessions": 1,
+  "oi_lag_sessions": 0,
   "volume_date": "2026-12-30",
   "volume_is_live": false
 }
